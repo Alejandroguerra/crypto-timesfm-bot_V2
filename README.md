@@ -1,18 +1,18 @@
 # 🧠 TimesFM Crypto Predictor
 
-**Última actualización:** `2026-12-03 16:03:30 UTC`
+**Última actualización:** `2026-12-04 09:17:56 UTC`
 
 > Predicciones generadas utilizando el modelo fundacional *TimesFM* de Google Research. Horizonte de predicción: 12 horas.
 
 | Criptomoneda | Precio Actual | Proyección (12h) | Variación Est. | Señal Sugerida |
 | :--- | :--- | :--- | :--- | :--- |
-| **BTC** | $54889.3984 | $57119.2383 | +4.06% 📈 | **COMPRA 🟢** |
-| **ETH** | $1619.08 | $1616.7188 | -0.15% 📉 | **MANTENER ⚪** |
-| **SOL** | $68.85 | $69.9628 | +1.62% 📈 | **COMPRA 🟢** |
-| **BNB** | $527.72 | $554.2604 | +5.03% 📈 | **COMPRA 🟢** |
-| **XRP** | $0.8932 | $0.9349 | +4.67% 📈 | **COMPRA 🟢** |
-| **ADA** | $0.1438 | $0.1446 | +0.60% 📈 | **MANTENER ⚪** |
-| **AVAX** | $6.348 | $6.3315 | -0.26% 📉 | **MANTENER ⚪** |
-| **LINK** | $8.807 | $8.8072 | +0.00% 📈 | **MANTENER ⚪** |
-| **DOT** | $0.6595 | $0.648 | -1.75% 📉 | **VENTA 🔴** |
-| **NEAR** | $3.5231 | $3.4222 | -2.86% 📉 | **VENTA 🔴** |
+| **BTC** | $50984.5781 | $50900.0039 | -0.17% 📉 | **MANTENER ⚪** |
+| **ETH** | $1546.54 | $1571.8778 | +1.64% 📈 | **COMPRA 🟢** |
+| **SOL** | $66.86 | $67.6659 | +1.21% 📈 | **MANTENER ⚪** |
+| **BNB** | $496.8 | $500.4625 | +0.74% 📈 | **MANTENER ⚪** |
+| **XRP** | $0.822 | $0.8198 | -0.26% 📉 | **MANTENER ⚪** |
+| **ADA** | $0.1377 | $0.142 | +3.17% 📈 | **COMPRA 🟢** |
+| **AVAX** | $6.042 | $6.1907 | +2.46% 📈 | **COMPRA 🟢** |
+| **LINK** | $8.419 | $8.3528 | -0.79% 📉 | **MANTENER ⚪** |
+| **DOT** | $0.6005 | $0.6294 | +4.81% 📈 | **COMPRA 🟢** |
+| **NEAR** | $3.3003 | $3.3451 | +1.36% 📈 | **MANTENER ⚪** |
